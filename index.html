@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprite Animation F2025 - Daniel Carranza</title>
+    <link rel="stylesheet" href="m-style.css">
+</head>
+<body>
+
+    <!-- HEADER: name + assignment title -->
+    <header class="page-header">
+        <h1>Daniel Carranza – Sprite Animation F2025</h1>
+    </header>
+
+    <div class="outer-wrapper">
+        <div class="description-box">
+            <p>
+                <strong>Animated Sprite Effect!</strong><br>
+                This animation uses a sprite sheet of pineapple frames.<br>
+                The JavaScript cycles through the frames and draws them<br>
+                onto the canvas very quickly to create a smooth animation.
+            </p>
+        </div>
+
+        <!-- sprite image (hidden in CSS, just used by JS) -->
+        <img id="mandrake" src="spite-pineapple.png" alt="Pineapple sprite">
+
+        <div id="container">
+            <div id="controls">
+                <p>Play animation:</p>
+                <input type="radio" name="animation" id="all" checked>
+                <label for="all">All</label><br>
+
+                <input type="radio" name="animation" id="grow">
+                <label for="grow">Grow</label>
+
+                <input type="radio" name="animation" id="wink">
+                <label for="wink">Wink</label>
+
+                <input type="radio" name="animation" id="float">
+                <label for="float">Float</label>
+
+                <input type="radio" name="animation" id="hide">
+                <label for="hide">Hide</label>
+            </div>
+
+            <!-- responsive canvas -->
+            <canvas id="canvas1"></canvas>
+        </div>
+    </div>
+
+    <script src="m-script.js" defer></script>
+</body>
+</html>

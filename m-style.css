@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background + base layout */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1f2937 0, #020617 55%, #000 100%);
+  color: #e5e7eb;
+}
+
+/* Header styling (name + title) */
+.page-header {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.page-header h1 {
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  color: #fbbf24;
+  letter-spacing: 0.03em;
+}
+
+/* Main wrapper */
+.outer-wrapper {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 0 16px 40px;
+}
+
+/* Description */
+.description-box {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Container holding controls + canvas */
+#container {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Controls */
+#controls {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+#controls > p {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+#controls label {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Responsive canvas */
+#canvas1 {
+  width: 100%;        /* responsive width */
+  height: auto;       /* keep aspect ratio */
+  border-radius: 12px;
+  border: 2px solid #4b5563;
+  background: radial-gradient(circle at bottom, #0f172a 0, #020617 70%);
+}
+
+/* Hide the sprite image (only used by JS) */
+#mandrake {
+  display: none;
+}
+
+/* Larger screens: controls and canvas side by side */
+@media (min-width: 768px) {
+  #container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  #controls {
+    flex: 0 0 230px;
+  }
+
+  #canvas1 {
+    flex: 1;
+  }
+}
